@@ -1,0 +1,42 @@
+<svg
+  width="300"
+  height="160"
+  viewBox="0 0 300 160"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Triallo logo</title>
+  <desc id="desc">Wordmark "triallo" with a diagonally split orange pill symbol.</desc>
+
+  <!-- Wordmark -->
+  <text
+    x="20"
+    y="108"
+    fill="#032947"
+    font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    font-weight="700"
+    font-size="80"
+    letter-spacing="0.02em"
+  >
+    triall
+  </text>
+
+  <defs>
+    <!-- Circle clipping shape -->
+    <clipPath id="pillClip">
+      <circle cx="240" cy="80" r="35" />
+    </clipPath>
+  </defs>
+
+  <!-- Base circle (light orange) -->
+  <circle cx="240" cy="80" r="35" fill="#FFA526" />
+
+  <!-- Darker diagonal half (new opposite diagonal) -->
+  <!-- Visible diagonal is between (190,130) and (290,30) -->
+  <polygon
+    points="190,130 290,30 300,0 300,160"
+    fill="#FF782A"
+    clip-path="url(#pillClip)"
+  />
+</svg>
